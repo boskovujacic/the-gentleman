@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="sr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#111111">
+
+    <title>THE GENTLEMAN | Premium Barber Shop</title>
+
+    <meta name="description" content="THE GENTLEMAN – premium barber shop u Baru. Profesionalno šišanje, uređivanje brade i vrhunska usluga.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="THE GENTLEMAN | Premium Barber Shop">
+    <meta property="og:description" content="Otkrij iskustvo vrhunskog barber zanata u Baru. Preciznost, stil i pažnja prema detaljima.">
+    <meta property="og:image" content="https://tvoj-domen.com/images/og-image.jpg">
+    <meta property="og:locale" content="sr_ME">
+    <meta property="og:site_name" content="THE GENTLEMAN">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            THE <span>GENTLEMAN</span>
+        </a>
+
+        <nav class="nav">
+            <a href="#home">Početna</a>
+            <a href="#about">O nama</a>
+            <a href="#services">Usluge</a>
+            <a href="#gallery">Galerija</a>
+            <a href="#contact">Kontakt</a>
+        </nav>
+
+        <a href="#booking" class="header-button">
+            Zakaži termin
+        </a>
+
+    </header>
+
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="hero-subtitle">
+                    PREMIUM BARBER EXPERIENCE
+                </p>
+
+                <h1>
+                    Stil koji<br>
+                    <span>govori za tebe</span>
+                </h1>
+
+                <p class="hero-description">
+                    Više od običnog šišanja. Otkrij iskustvo
+                    vrhunskog barber zanata i pažnje prema detaljima.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#booking" class="button-primary">
+                        Zakaži termin
+                    </a>
+
+                    <a href="#services" class="button-secondary">
+                        Naše usluge
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-overlay"></div>
+
+        </section>
+
+
+        <section class="about" id="about">
+
+            <p class="section-label">THE GENTLEMAN EXPERIENCE</p>
+
+            <h2>
+                Tradicija zanata<br>
+                <span>Moderan stil</span>
+            </h2>
+
+            <p>
+                Svaki detalj je važan. Od preciznog šišanja
+                do savršenog oblikovanja brade, naš cilj je
+                da svaki klijent izađe sa stilom i samopouzdanjem.
+            </p>
+
+        </section>
+
+
+        <section class="services" id="services">
+
+            <p class="section-label">ŠTA NUDIMO</p>
+
+            <h2>Naše usluge</h2>
+
+            <div class="services-grid">
+
+                <article class="service-card">
+                    <h3>Muško šišanje</h3>
+                    <p>Precizno šišanje prilagođeno tvom stilu.</p>
+                    <span>15 €</span>
+                </article>
+
+                <article class="service-card">
+                    <h3>Uređivanje brade</h3>
+                    <p>Oblikovanje i njega za savršen izgled.</p>
+                    <span>10 €</span>
+                </article>
+
+                <article class="service-card">
+                    <h3>Hair & Beard</h3>
+                    <p>Kompletan tretman za besprijekoran izgled.</p>
+                    <span>22 €</span>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <section class="gallery" id="gallery">
+
+            <p class="section-label">NAŠ RAD</p>
+
+            <h2>Detalji prave razliku</h2>
+
+           
+     <div class="gallery-grid">
+
+      <div class="gallery-item">
+        <img src="images/gallery1.jpg" alt="Moderni fade haircut" onclick="openLightbox(this)">
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/gallery2.jpg" alt="Profesionalno uređivanje brade" onclick="openLightbox(this)">
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/gallery3.jpg" alt="Barber šišanje" onclick="openLightbox(this)">
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/gallery4.jpg" alt="Muška frizura" onclick="openLightbox(this)">
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/gallery5.jpg" alt="Barber detalji" onclick="openLightbox(this)">
+      </div>
+
+       <div class="gallery-item">
+        <img src="images/gallery6.jpg" alt="Premium barber stil" onclick="openLightbox(this)">
+       </div>
+
+     </div>
+
+
+        </section>
+
+
+        
+<section class="booking" id="booking">
+
+    <p class="section-label">REZERVIŠI SVOJ TERMIN</p>
+
+    <h2>Vrijeme je za promjenu</h2>
+
+    <p class="booking-description">
+        Izaberi uslugu i željeni termin.
+        Mi ćemo se pobrinuti za ostatak.
+    </p>
+
+    <form class="booking-form" id="booking-form"
+      action="https://formspree.io/f/xnpdeweb"
+      method="POST">
+
+        <div class="form-group">
+            <label for="booking-name">Ime i prezime</label>
+            <input type="text" id="booking-name" name="name"
+                placeholder="Unesi svoje ime" required>
+        </div>
+
+        <div class="form-group">
+            <label for="booking-phone">Broj telefona</label>
+            <input type="tel" id="booking-phone" name="phone"
+                placeholder="+382 69 000 000" required>
+        </div>
+
+        <div class="form-group">
+            <label for="booking-service">Izaberi uslugu</label>
+            <select id="booking-service" name="service" required>
+                <option value="">Odaberi uslugu</option>
+                <option value="Muško šišanje">Muško šišanje – 15€</option>
+                <option value="Oblikovanje brade">Oblikovanje brade – 10€</option>
+                <option value="Šišanje i brada">Šišanje i brada – 22€</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="booking-date">Datum</label>
+            <input type="date" id="booking-date" name="date" required>
+        </div>
+
+        <div class="form-group">
+            <label for="booking-time">Vrijeme</label>
+            <select id="booking-time" name="time" required>
+                <option value="">Odaberi vrijeme</option>
+                <option>09:00</option>
+                <option>10:00</option>
+                <option>11:00</option>
+                <option>12:00</option>
+                <option>13:00</option>
+                <option>14:00</option>
+                <option>15:00</option>
+                <option>16:00</option>
+                <option>17:00</option>
+                <option>18:00</option>
+                <option>19:00</option>
+            </select>
+        </div>
+
+        <button type="submit" class="button-primary">
+            Pošalji zahtjev
+        </button>
+
+    </form>
+
+    <p class="booking-message" id="booking-message"></p>
+    
+</section>
+
+
+
+        
+<section class="contact" id="contact">
+
+    <p class="section-label">POSJETI NAS</p>
+
+    <h2>Vidimo se u <span>Baru</span></h2>
+
+    <p class="contact-description">
+        Tvoj stil zaslužuje pažnju. Posjeti nas i prepusti
+        se iskustvu vrhunskog barber zanata.
+    </p>
+
+    <div class="contact-info">
+
+        <div class="contact-item">
+            <span class="contact-icon">⌖</span>
+            <h3>Lokacija</h3>
+            <p>Bar, Crna Gora</p>
+        </div>
+
+        <div class="contact-item">
+            <span class="contact-icon">✆</span>
+            <h3>Telefon</h3>
+            <a href="tel:+38269000000">+382 69 000 000</a>
+        </div>
+
+        <div class="contact-item">
+            <span class="contact-icon">◷</span>
+            <h3>Radno vrijeme</h3>
+            <p>Pon – Sub: 09:00 – 20:00</p>
+        </div>
+
+    </div>
+
+</section>
+
+    </main>
+
+
+   <footer class="footer">
+
+    <div class="footer-top">
+
+        <div class="footer-brand">
+            <a href="#home" class="logo">
+                THE <span>GENTLEMAN</span>
+            </a>
+
+            <p>
+                Preciznost, stil i tradicija barber zanata.
+                Tvoje mjesto za vrhunski izgled.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Brzi linkovi</h3>
+            <a href="#home">Početna</a>
+            <a href="#about">O nama</a>
+            <a href="#services">Usluge</a>
+            <a href="#gallery">Galerija</a>
+            <a href="#contact">Kontakt</a>
+        </div>
+
+        <div class="footer-contact">
+    <h3>Kontakt</h3>
+    <p>Bar, Crna Gora</p>
+    <a href="tel:+38269000000">+382 69 000 000</a>
+
+    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="instagram-link">
+        <span>◎</span> Instagram
+    </a>
+    </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 THE GENTLEMAN. All rights reserved.</p>
+        <p>Designed with precision.</p>
+    </div>
+
+</footer>
+
+    <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+
+    <span class="lightbox-close" onclick="closeLightbox(event)">&times;</span>
+
+    <button class="lightbox-arrow left" onclick="changeImage(-1, event)">&#10094;</button>
+
+    <img id="lightbox-image" src="" alt="Uvećana fotografija" onclick="event.stopPropagation()">
+
+    <button class="lightbox-arrow right" onclick="changeImage(1, event)">&#10095;</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
